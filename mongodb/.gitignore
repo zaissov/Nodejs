@@ -1,0 +1,14 @@
+# Ignorar dependências
+node_modules/
+
+# Ignorar arquivos de build
+/dist
+/build
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar arquivos de configuração local
+.env
+*.log
